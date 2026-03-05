@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "Furigana Toggle (Current Tab)",
+  "description": "Hide or show ruby furigana (rt) on the current tab.",
+  "version": "1.0.0",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "Furigana Toggle",
+    "default_popup": "popup.html"
+  }
+}
